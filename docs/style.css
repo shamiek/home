@@ -1,0 +1,127 @@
+/* ==========================================================================
+   Custom site styles (loaded via params.customCSS: true in config.yaml)
+
+   Note: head.html includes /style.css BEFORE layouts/index.html includes
+   /css/index.css, so selectors here are prefixed with `body` to beat the
+   theme's default rules in themes/hugo-profile/static/css/index.css.
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   Hero section typography & colors (config.yaml -> params.hero):
+     - hero.intro    -> #hero .subtitle
+     - hero.title    -> #hero h2
+     - hero.subtitle -> #hero h3
+   -------------------------------------------------------------------------- */
+
+/* hero.intro: "Hi there, my name is" */
+body #hero .subtitle {
+    display: block; /* Ensure block alignment matching h2, h3, and p */
+    margin: 0 0 0.5rem 0;
+    padding: 0;
+    text-align: left;
+    font-size: clamp(14px, 5vw, 20px);
+    color: var(--text-color);
+    opacity: 1; /* Override theme's opacity: 0.6 so text isn't washed-out grey */
+}
+
+/* hero.title: "Shamiek." */
+body #hero h2 {
+    margin: 0 0 0.5rem 0;
+    padding: 0;
+    text-align: left;
+    font-size: clamp(40px, 8vw, 40px);
+    color: var(--primary-color) !important; /* !important required to override index.css */
+}
+
+/* hero.subtitle: "Postdoc, PhD @ USI | Masters @ Purdue | B. Tech @ IIT G" */
+body #hero h3 {
+    margin: 0 0 0.5rem 0;
+    padding: 0;
+    text-align: left;
+    max-width: 750px; /* Controls subtitle horizontal width (match hero p, or e.g. 100%, 42rem, 720px) */
+    font-size: clamp(40px, 8vw, 42px);
+    color: var(--text-color);
+    opacity: 1; /* Override theme's opacity: 0.5 so text isn't washed-out grey */
+}
+
+/* hero.content paragraph */
+body #hero p {
+    margin: 20px 0 0 0;
+    padding: 0;
+    text-align: left;
+    max-width: 750px; /* Controls content horizontal width (theme default: 640px; use 100% for full column) */
+    color: var(--text-color);
+    opacity: 1; /* Override theme's opacity: 0.8 */
+}
+
+/* Align social icons flush with hero text left edge when hero.button.enable is false */
+body #hero .content > .row > .col-auto:first-child:not(:has(*)) {
+    padding-right: 0;
+}
+
+/* --------------------------------------------------------------------------
+   Horizontal stretch / width for About Me, Education, and Experience (>= 768px)
+   Theme defaults:
+     - About Me   -> 75%    (col-sm-9 col-md-9 col-lg-9)
+     - Education  -> 75%    (col-md-9)
+     - Experience -> 66.67% (col-md-8 col-lg-8)
+   Use percentages (e.g. 75%, 85%, 100%) or width: 100%; max-width: 960px;
+   -------------------------------------------------------------------------- */
+
+@media (min-width: 768px) {
+    /* Keep About image (if any) and content stacked & centered at any width */
+    body #about .row {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    /* About Me */
+    body #about .content {
+        width: 85%;
+        max-width: 100%;
+    }
+
+    /* Education */
+    body #education .col-md-9 {
+        width: 85%;
+        max-width: 100%;
+    }
+
+    /* Experience (matched to 75%; theme default was 66.67%) */
+    body #experience .col-md-8 {
+        width: 85%;
+        max-width: 100%;
+    }
+}
+
+/* --------------------------------------------------------------------------
+   Keep non-accent body & heading text crisp (no washed-out opacity)
+   -------------------------------------------------------------------------- */
+
+body #about .content {
+    opacity: 1 !important;
+}
+
+body #experience .tab-pane > *,
+body #experience .tab-pane small,
+body #experience .nav-item .nav-link.active,
+body #achievements .card h5 {
+    opacity: 1;
+}
+
+/* Keep Education card borders subtle when secondaryTextColor is black */
+body #education .card {
+    border: 1px solid rgba(0, 102, 204, 0.25) !important;
+}
+
+body #education .card:hover {
+    border: 1px solid var(--primary-color) !important;
+}
+
+body.dark #education .card {
+    border: 1px solid rgba(255, 255, 255, 0.2) !important;
+}
+
+body.dark #education .card:hover {
+    border: 1px solid var(--primary-color) !important;
+}
