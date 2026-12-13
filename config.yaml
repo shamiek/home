@@ -57,6 +57,7 @@ params:
   title: ''
   description: Welcome to my site
   staticPath: '' # The path to serve the static files from
+  customCSS: true
   # favicon: "/fav.png"
   # icon: dog
   icon: smile
@@ -86,21 +87,21 @@ params:
     textAlign: left # default: left
 
   # color preference
-  # color:
-  #   textColor:
-  #   secondaryTextColor:
-  #   backgroundColor:
-  #   secondaryBackgroundColor:
-  #   primaryColor:
-  #   secondaryColor:
+  color:
+    textColor: '#000000'
+    secondaryTextColor: '#000000'
+    backgroundColor: '#e6f4ff'
+    secondaryBackgroundColor: '#d6ecff'
+    primaryColor: '#0066cc'
+    secondaryColor: '#ffffff'
 
-  #   darkmode:
-  #     textColor:
-  #     secondaryTextColor:
-  #     backgroundColor:
-  #     secondaryBackgroundColor:
-  #     primaryColor:
-  #     secondaryColor:
+    darkmode:
+      textColor: '#ffffff'
+      secondaryTextColor: '#d1d5db'
+      backgroundColor: '#18191a'
+      secondaryBackgroundColor: '#212529'
+      primaryColor: '#66b2ff'
+      secondaryColor: '#212529'
 
   # If you want to customize the menu, you can change it here
   navbar:
@@ -121,7 +122,7 @@ params:
   # Hero
   hero:
     enable: true
-    intro: 'Hi, my name is'
+    intro: 'Hi there, my name is'
     title: 'Shamiek.'
     subtitle: 'Postdoc, PhD @ USI | Masters @ Purdue | B. Tech @ IIT G'
     # content: "I tend to make use of modern web technologies to build websites that looks great, feels fantastic, and functions correctly. I am part of the [SWSYTEMS lab](https://swystems.usi.ch/) founded by [Prof. Patrick Eugster](https://www.inf.usi.ch/faculty/eugstp). Università della Svizzera Italiana"
@@ -200,14 +201,15 @@ params:
         # A hybrid solution to distributed confidentiality-preserving data analytics (HYDRA) based on Apache Spark which supports both Intel SGX and parital homomorphic encryption (PHE) in isolation or their hybrid combo to achieve end-to-end confidential guarantees based on a novel formulation of noninterference.
         # **Shamiek Mangipudi**, Pavel Chuprikov, Patrick Eugster, Malte Viering, Savvas Savvides.
         # Grateful to be awarded the prestigious [Bridge Proof of Concept grant for young researchers](https://www.bridge.ch/en/OUlwVr73Qg55dJtK/page/funding/proof-of-concept).\ STRIDE - secure transparent resilient independent distributed execution.
+        # [[Paper]](https://swystems.usi.ch/files/Scylla.pdf)
         content: |-
 
-          - **Confidential Analytics with Scylla**. Published at [SoCC](https://doi.org/10.1145/3772052.3772209). [Link to paper.](https://swystems.usi.ch/files/Scylla.pdf)
+          - [**Confidential Analytics with Scylla**](https://doi.org/10.1145/3772052.3772209). Published at [SoCC](https://dl.acm.org/doi/proceedings/10.1145/3772052).
 
-          - [Security Policy as Code](https://doi.org/10.1109/MSEC.2025.3535803). Published at [IEEE S&P](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=8013).
+          - [**Security Policy as Code**](https://doi.org/10.1109/MSEC.2025.3535803). Published at [IEEE S&P](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=8013).
 
-          - [Generalized policy-based noninterference for efficient confidentiality-preservation.](https://dl.acm.org/doi/10.1145/3591231) Published at [PLDI](https://dl.acm.org/journal/pacmpl). \
-          [Link to full paper.](https://swystems.usi.ch/files/hydra_supplementary.pdf)
+          - [**Generalized policy-based noninterference for efficient confidentiality-preservation**.](https://dl.acm.org/doi/10.1145/3591231) Published at [PLDI](https://dl.acm.org/toc/pacmpl/2023/7/PLDI).
+          [[Full paper]](https://swystems.usi.ch/files/hydra_supplementary.pdf)
 
           Courses:
            - Distributed Systems, Data Management, Distributed Algorithms, Software Analysis.
@@ -271,11 +273,11 @@ params:
         date: '2024 - present'
         content: |-
           - Recipient of the prestigious [Bridge PoC grant of 130k CHF](https://www.bridge.ch/en/OUlwVr73Qg55dJtK/page/funding/proof-of-concept) for STRIDE (secure transparent resilient independent distributed execution).
-          - Co-supervised PhD project on offloading AES-GCM network encryption to custom Memory Encryption Engine (MEE) extensions for RDMA over Confidential VMs (Intel TDX/TDISP), analyzing out-of-order DRAM, PCIe, and parallel GHASH trade-offs.
-          - Co-supervised PhD project on enforcing quantitative declassification in Information-Flow Control (IFC) frameworks using differential noise mechanisms.
+          - Co-supervised PhD project on offloading AES-GCM network encryption to custom Memory Encryption Engine (MEE) extensions for RDMA over Confidential VMs (Intel TDX/TDISP), analyzing out-of-order DRAM, PCIe, and parallel GHASH trade-offs. Submission under review at ISCA.
+          - Co-supervised PhD project on enforcing quantitative declassification in Information-Flow Control (IFC) frameworks using differential noise mechanisms. Submission under review at PLDI.
           - Co-supervised PhD project on designing a programmatic framework to generalize differentially private binary tree mechanisms under continual observation across diverse streaming aggregation queries.
-          - Worked on a [patent](https://patents.google.com/patent/US20250371012A1/en) under submission.
-          - Worked on two Bridge Discovery grant proposals.
+          - [Patent](https://patents.google.com/patent/US20250371012A1/en) under submission.
+          - Contributed to two Bridge Discovery grant proposals.
           - Co-supervised Master project on securing differentially private stream processing [(DP-SQLP)](https://dl.acm.org/doi/10.14778/3685800.3685833) in Apache Storm by executing privacy-critical components within Intel SGX enclaves for untrusted cloud deployments.
       - job: 'Software Developer'
         company: 'SensorHound'
@@ -305,7 +307,7 @@ params:
           url: 'https://example.com'
         info:
           enable: false
-          content: I worked as a visiting research intern for 8 weeks at SensorHound.
+          content: I worked as a visiting research intern for 2 months.
         content: |
           I worked as a **research intern** in the area of **software engineering** and **computer vision**.
 
