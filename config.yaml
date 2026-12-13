@@ -128,7 +128,7 @@ params:
     # content: "I tend to make use of modern web technologies to build websites that looks great, feels fantastic, and functions correctly. I am part of the [SWSYTEMS lab](https://swystems.usi.ch/) founded by [Prof. Patrick Eugster](https://www.inf.usi.ch/faculty/eugstp). Università della Svizzera Italiana"
     #I am broadly interested in distributed systems, security, programming languages and their interaction
     # Before that, I received my PhD from USI under supervision of [Patrick Eugster](https://www.inf.usi.ch/faculty/eugstp).
-    content: 'I am a postdoc in the [SWSYTEMS lab](https://swystems.usi.ch/) at [USI](https://www.usi.ch/en). Prior to that I finished my Masters at [Purdue](https://www.cs.purdue.edu/) and Bachelors at [IIT Guwahati](https://www.iitg.ac.in/). As an [AWS Certified Solutions Architect](https://www.credly.com/badges/567befc3-ff07-40ee-987e-79e4c7b03b44), I have experience in designing and developing cloud-native secure scalable distributed big data processing systems spanning cloud service providers such as AWS, Azure, and GCP. I like to ski, hike, swim, cook, do yoga etc.'
+    content: 'I am currently a postdoc in the [SWYSTEMS lab](https://swystems.usi.ch/) at [USI](https://www.usi.ch/en), where I completed my PhD. Prior to that, I earned my Masters at [Purdue University](https://www.cs.purdue.edu/) and Bachelors at [IIT Guwahati](https://www.iitg.ac.in/). I work at the intersection of distributed systems, security, and cloud computing to build scalable, confidential big data systems across AWS, Azure, and GCP. I am also an [AWS Certified Solutions Architect](https://www.credly.com/badges/567befc3-ff07-40ee-987e-79e4c7b03b44). When I am AFK, I enjoy skiing, hiking, swimming, cooking, or on a yoga mat.'
     image: me.png
     bottomImage:
       enable: true
@@ -167,20 +167,17 @@ params:
     title: 'About Me'
     image: '/images/me.png'
     content: |-
-      Deeply proficient in the Apache Spark ecosystem, building
-      complex ETL pipelines. Specialized expertise in
-      confidential data analytics, Trusted Execution Environments (TEEs), and multi-cloud infrastructure automation and adept at optimizing cloud resource allocation for data-intensive workloads on multi-node clusters.
+      I worked extensively with the **Apache Spark** ecosystem, building complex ETL pipelines and custom secure runtimes while optimizing cloud resource allocation for data-intensive workloads on multi-node clusters. On the research and security side, I specialize in confidential data analytics, Trusted Execution Environments (TEEs), and multi-cloud infrastructure automation. Previously, as a Lead Software Engineer at SensorHound, I also built custom LLVM/Clang instrumentation tools and low-footprint telemetry pipelines feeding custom SIEM observability dashboards for runtime monitoring.
     skills:
       enable: true
       title: 'Some technologies I have worked with include:'
       items:
-        - Apache Spark, Hadoop, Kafka, Airflow, Storm, ETL pipelines
-        - Scala, Java, Python, C, C++, PostgreSQL, pgvector, Vector databases
+        - Apache Spark, Hadoop, Kafka, Airflow, Storm, PostgreSQL (pgvector)
+        - Scala, Java, Python, C, C++, LLVM/Clang, Bash
         - AWS (Nitro, VPCs, ASGs, S3), Azure, GCP, TEEs (AMD SEV, Intel SGX/TDX)
-        - Ansible, Terraform, Tailscale, Docker, Kubernetes (K8s), Bash, CI/CD
+        - Kubernetes (K8s), Docker, Terraform, Ansible, Tailscale, Xen, KVM, QEMU, CI/CD
         - Grafana, Prometheus, Thanos, Mimir, Kibana
         - 'Flask, Jinja'
-        - 'Xen, KVM, QEMU'
         - 'Jekyll, Hugo'
 
   # Education
@@ -274,7 +271,7 @@ params:
         content: |-
           - Recipient of the prestigious [Bridge PoC grant of 130k CHF](https://www.bridge.ch/en/OUlwVr73Qg55dJtK/page/funding/proof-of-concept) for STRIDE (secure transparent resilient independent distributed execution).
           - Co-supervised PhD project on offloading AES-GCM network encryption to custom Memory Encryption Engine (MEE) extensions for RDMA over Confidential VMs (Intel TDX/TDISP), analyzing out-of-order DRAM, PCIe, and parallel GHASH trade-offs. Submission under review at ISCA.
-          - Co-supervised PhD project on enforcing quantitative declassification in Information-Flow Control (IFC) frameworks using differential noise mechanisms. Submission under review at PLDI.
+          - Co-supervised PhD project on enforcing **quantitative declassification** in Information-Flow Control (IFC) frameworks using differential noise mechanisms. Submission under review at PLDI.
           - Co-supervised PhD project on designing a programmatic framework to generalize differentially private binary tree mechanisms under continual observation across diverse streaming aggregation queries.
           - [Patent](https://patents.google.com/patent/US20250371012A1/en) under submission.
           - Contributed to two Bridge Discovery grant proposals.

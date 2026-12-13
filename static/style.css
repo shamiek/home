@@ -95,11 +95,36 @@ body #hero .content > .row > .col-auto:first-child:not(:has(*)) {
 }
 
 /* --------------------------------------------------------------------------
-   Keep non-accent body & heading text crisp (no washed-out opacity)
+   Keep non-accent body & heading text uniform crisp black (400 normal / 700 bold)
+   - About Me, Education, Achievements, Contact: Lora 400 normal / 700 bold
+   - Experience content: Roboto 400 normal / 700 bold (Alata has no bold weight)
    -------------------------------------------------------------------------- */
 
 body #about .content {
+    color: var(--text-color);
+    font-weight: 400;
     opacity: 1 !important;
+}
+
+body #education .card-body,
+body #education .education-content {
+    color: var(--text-color);
+    font-weight: 400;
+    opacity: 1;
+}
+
+body #education .card-title {
+    font-weight: 600;
+}
+
+body #education .card .card-body .education-content a {
+    opacity: 1;
+}
+
+body #experience #pills-tabContent {
+    font-family: "Roboto", sans-serif;
+    color: var(--text-color);
+    font-weight: 400;
 }
 
 body #experience .tab-pane > *,
@@ -107,6 +132,24 @@ body #experience .tab-pane small,
 body #experience .nav-item .nav-link.active,
 body #achievements .card h5 {
     opacity: 1;
+}
+
+body #achievements .card-text,
+body #contact {
+    font-weight: 400;
+    opacity: 1;
+}
+
+/* Ensure crisp bold contrast across all sections */
+body #about .content strong,
+body #about .content b,
+body #education .education-content strong,
+body #education .education-content b,
+body #experience #pills-tabContent strong,
+body #experience #pills-tabContent b,
+body #achievements .card-text strong,
+body #achievements .card-text b {
+    font-weight: 700;
 }
 
 /* Keep Education card borders subtle when secondaryTextColor is black */
